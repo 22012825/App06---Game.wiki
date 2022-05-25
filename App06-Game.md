@@ -10,11 +10,10 @@ Welcome to the CO453-Applications-Programming-ASWijeratne wiki!
 
 
 Screen shots
-
-![Start Screen] (https://user-images.githubusercontent.com/72076192/170299435-5b2c2661-a4ad-467c-8f34-bf605f9b5796.PNG)
-![Mid Game] (https://user-images.githubusercontent.com/72076192/170299632-efe3d476-e0e3-4c11-83aa-ab8f3cb1af90.PNG)
-![Lose Condition] (https://user-images.githubusercontent.com/72076192/170299720-1f6c0dab-3563-4d6e-9f3e-15defe113d67.PNG) 
-![Win Condition] (https://user-images.githubusercontent.com/72076192/170300578-233ef316-6bd1-4625-8b35-95ccb9cf5f6d.PNG)
+![Start Screen](https://user-images.githubusercontent.com/72076192/170299435-5b2c2661-a4ad-467c-8f34-bf605f9b5796.PNG)
+![Mid Game](https://user-images.githubusercontent.com/72076192/170299632-efe3d476-e0e3-4c11-83aa-ab8f3cb1af90.PNG)
+![Lose Condition](https://user-images.githubusercontent.com/72076192/170299720-1f6c0dab-3563-4d6e-9f3e-15defe113d67.PNG) 
+![Win Condition](https://user-images.githubusercontent.com/72076192/170300578-233ef316-6bd1-4625-8b35-95ccb9cf5f6d.PNG)
 
 
 
